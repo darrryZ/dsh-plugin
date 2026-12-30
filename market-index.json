@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "title": {
+    "en": "darrryZ DSH plugin index",
+    "zh": "darrryZ DSH 插件索引"
+  },
+  "description": {
+    "en": "A small, self-hosted plugin index for DSH.",
+    "zh": "自用并可供团队使用的 DSH 插件索引。"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-keep-awake-windows",
+      "title": {
+        "en": "Keep awake (Windows)",
+        "zh": "保持唤醒（Windows）"
+      },
+      "description": {
+        "en": "Keeps an unlocked Windows session active on AC power while DSH runs, and adds a keep_awake status/pause/resume tool.",
+        "zh": "DSH 运行时在接通电源的 Windows 上保持未锁定的会话活跃，并提供 keep_awake 状态、暂停和恢复工具。"
+      },
+      "icon": "assets/icon-180.png",
+      "author": "darrryZ",
+      "homepage": "https://github.com/darrryZ/dsh-plugin",
+      "repository": {
+        "url": "https://github.com/darrryZ/dsh-plugin"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "windows",
+          "keep-awake",
+          "power"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798593569,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/darrryZ/dsh-plugin",
+            "commit": "6786afffb358631b0f771d211bd2ceb905f31549"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          }
+        }
+      ]
+    }
+  ]
+}
