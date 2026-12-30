@@ -15,6 +15,12 @@
           "en": "Tools",
           "zh": "工具"
         }
+      },
+      "model": {
+        "title": {
+          "en": "Models & Providers",
+          "zh": "模型与账号接入"
+        }
       }
     },
     "labels": {},
@@ -59,6 +65,49 @@
           "engines": {
             "dsh": "^0.3.0-rc.3"
           }
+        }
+      ]
+    },
+    {
+      "name": "dsh-workbuddy-hub",
+      "title": {
+        "en": "WorkBuddy Hub",
+        "zh": "WorkBuddy Hub"
+      },
+      "description": {
+        "en": "Runs the bundled workbuddy2api-hub gateway on loopback and registers locally signed-in WorkBuddy desktop accounts as a DSH model provider; Windows desktop-client credential scanning only.",
+        "zh": "在回环地址运行内置 workbuddy2api-hub 网关，将本机已登录的 WorkBuddy 桌面客户端账号接入为 DSH 模型 provider；仅支持扫描 Windows 桌面客户端凭据。"
+      },
+      "author": "workbuddy2hub contributors",
+      "homepage": "https://github.com/darrryZ/self-market/tree/main/dsh-workbuddy-hub",
+      "repository": {
+        "url": "https://github.com/darrryZ/self-market",
+        "directory": "dsh-workbuddy-hub"
+      },
+      "metadata": {
+        "category": "model",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "workbuddy",
+          "codebuddy",
+          "model-provider",
+          "desktop-client"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.6",
+          "publishTimestamp": 1798601271,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/darrryZ/self-market",
+            "commit": "0c8ed346991406a20a40696b26d58443c2fe40e2",
+            "path": "dsh-workbuddy-hub"
+          },
+          "engines": {}
         }
       ]
     }
