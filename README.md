@@ -67,6 +67,10 @@ If the plugin reports that another KeepAwake worker is already running, remove t
 - The current 10-minute lock comes from the domain group policy `[APPCN Policy][Global][ScreenSaver.Enable]`. This plugin uses ordinary user-mode input to avoid reaching the idle threshold; it is not a policy exemption. Confirm with IT that unattended use is allowed on a managed device, and still press `Win+L` before leaving.
 - It cannot prevent manual locking, another program explicitly requesting sleep or hibernation, or system shutdown.
 
+### Self-hosted plugin index
+
+This repository also hosts a format-1 DSH plugin index at `https://cdn.jsdelivr.net/gh/darrryZ/dsh-plugin@main/market-index.json`. Add it under **Plugins → Discover → Index sources** to find and install this plugin without the community catalog.
+
 ---
 
 ## 中文
@@ -135,3 +139,7 @@ If the plugin reports that another KeepAwake worker is already running, remove t
 - 仅支持 Windows。
 - 当前 10 分钟锁屏来自公司域组策略 `[APPCN Policy][Global][ScreenSaver.Enable]`；本插件只是以正常用户态输入避免空闲计时达到阈值，并非策略豁免。在受管设备上长期无人值守运行前，请确认符合公司规定；离开座位时仍建议手动按 `Win+L` 锁屏。
 - 不保证阻止手动锁屏、第三方程序主动请求休眠或系统关机。
+
+### 自建插件索引
+
+本仓库还提供一份 DSH 格式 1 的插件索引：`https://cdn.jsdelivr.net/gh/darrryZ/dsh-plugin@main/market-index.json`。在 **Plugins → Discover → 索引源** 添加该 URL，即可直接找到并安装本插件，无需等待社区目录。
