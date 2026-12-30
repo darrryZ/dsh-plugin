@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-keep-awake-windows
+      name: dsh-keep-awake-windows
+      config:
+        autoStart: true
+        pollSeconds: 5
+        idleThresholdSeconds: 240
+        minActionIntervalSeconds: 30
+        onlyWhenOnAc: true
+        logEnabled: true
+        logMaxBytes: 1048576

@@ -1,0 +1,45 @@
+{
+  "name": "dsh-keep-awake-windows",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Windows-only DeepSeek Harness plugin that keeps the Windows session active on AC power while DSH is running, and exposes a keep_awake control tool.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "runtime/KeepAwake.ps1",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "assets/icon-180.png"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darrryZ/dsh-plugin.git"
+  },
+  "homepage": "https://github.com/darrryZ/dsh-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/darrryZ/dsh-plugin/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "keep-awake",
+    "windows"
+  ]
+}

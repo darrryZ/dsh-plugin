@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Keep awake",
+    "description": "Starts automatically when enabled and keeps the Windows session active on AC power while DSH is running, resetting the idle timer before the screen-lock policy fires on an unlocked desktop. Ask the assistant in chat to check status, pause, or resume with the keep_awake tool; the plugin switch alone does not prove the worker is active. It never unlocks a locked screen, and the worker stops when DSH exits or the plugin is disabled."
+  }
+}
